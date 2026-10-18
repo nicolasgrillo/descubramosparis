@@ -272,6 +272,10 @@ Mantener una lista explícita de información que todavía debe confirmarse con 
 
 No bloquear el desarrollo de prototipos por estas incógnitas. Utilizar placeholders claramente identificados cuando sea necesario.
 
+## Contenido de referencia
+
+La muestra derivada de la guía PDF está en [content-sample.md](./content-sample.md). Usarla como fuente inicial para el contenido del sitio y como apoyo para mapear los tours al modelo conceptual. Antes de publicar, confirmar con la cliente la vigencia de textos, duraciones, inclusiones, disponibilidad y tarifas. Mantener los placeholders identificados y seguir los criterios del MVP para precios e información pendiente.
+
 ## Forma de trabajar
 
 Antes de añadir funcionalidades o complejidad:
